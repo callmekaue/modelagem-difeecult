@@ -2186,3 +2186,4 @@ npm test
 
 <p align="center"><img src="difeecult-readme-arquivos/fx/rodape.svg" alt="DifeeCult: feito para quem vive o carro" width="100%"></p>
 <p align="center"><sub>Projeto acadêmico de Engenharia de Software · UNICID · Modelagem de Banco de Dados</sub></p>
+<p align="center"><sub>Os dados e informações deste projeto pertencem à empresa DifeeCult (<a href="https://difee.com.br/">difee.com.br</a>) · Desenvolvido por Cicero Kauê Alves da Silva © 2026</sub></p>
